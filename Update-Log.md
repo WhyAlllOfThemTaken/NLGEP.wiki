@@ -1,6 +1,6 @@
 10/14/2026 (Wednesday)
 
-Beta
+**Beta
 
 -Created UI
 
@@ -10,7 +10,7 @@ Beta
 
 10/18/2026 (Sunday)
 
-Version 0.00
+**Version 0.00
 
 -Created Cloudflare page, https://nlgep.pages.dev
 
@@ -26,7 +26,7 @@ Version 0.00
 
 10/21/2026 (Wednesday)
 
-Version 0.50
+**Version 0.50
 
 -Created Historical Works Archive
 
