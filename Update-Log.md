@@ -15,3 +15,8 @@ Version 0.00
 
 10/21/2026 (Wednesday)
 Version 0.50
+-Created Historical Works Archive
+-Created Panic Key (;)
+-Created better UI
+-Created Load Options
+-Created 2 Articles, (To Kill a Mocking Bird & The Most Dangerous Game)
