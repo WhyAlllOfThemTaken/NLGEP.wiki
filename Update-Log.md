@@ -1,6 +1,6 @@
-10/14/2026 (Wednesday)
-
 ## Beta
+
+10/14/2026 (Wednesday)
 
 -Created UI
 
@@ -8,9 +8,9 @@
 
 -Created Games
 
-10/18/2026 (Sunday)
+## Version 0.00
 
-**Version 0.00
+10/18/2026 (Sunday)
 
 -Created Cloudflare page, https://nlgep.pages.dev
 
@@ -24,9 +24,9 @@
 
 -Created UI
 
-10/21/2026 (Wednesday)
+## Version 0.50
 
-**Version 0.50
+10/21/2026 (Wednesday)
 
 -Created Historical Works Archive
 
@@ -37,3 +37,8 @@
 -Created Load Options
 
 -Created 2 Articles, (To Kill a Mocking Bird & The Most Dangerous Game)
+
+## Version 1.00
+
+10/25/2026 (Sunday)
+
